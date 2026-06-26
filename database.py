@@ -19,7 +19,7 @@ def create_cypher(data):
 def add_to_vault(name, nonce, ciphertext, tag):
     vault.add(
         ids=[name],
-        documents=[name], # ChromaDB creates vector embeddings of the searchable site name
+        documents=[name],
         metadatas=[{
             "ciphertext": encode(ciphertext),
             "nonce": encode(nonce),
