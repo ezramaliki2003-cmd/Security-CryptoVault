@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+*.zip
+*.enc
+
+local_chroma_cache/
