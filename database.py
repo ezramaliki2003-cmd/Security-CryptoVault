@@ -34,7 +34,7 @@ if __name__ == '__main__':
     nonce, ciphertext, tag = create_cypher(data)
     add_to_vault(name, nonce, ciphertext, tag)
 
-    print(f"\n🔒 Success! Optimized, secure record committed for '{name}'.")
+    print(f"\nSuccess! Optimized, secure record committed for '{name}'.")
     print("Master Key:", encode(key))
 
 
